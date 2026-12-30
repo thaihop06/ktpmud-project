@@ -13,6 +13,7 @@
 - **Slide thuyết trình (>10 MB):** [Mở bộ slide trên Google Drive](https://drive.google.com/file/d/1Ba9VrfCxR7EIVULwRImIyXP1kgw_dtSX/view?usp=sharing) (theo Mục 3, quy tắc bắt buộc số 4 của hướng dẫn nộp bài); liên kết cũng có trong [slides/Slide](slides/Slide).
 - **Link video demo:** https://drive.google.com/file/d/1wq1493xqtghUf0s9X1OSWTcQ2H7XgMq4/view?usp=sharing
 - **Form khảo sát người dùng:** https://docs.google.com/forms/d/e/1FAIpQLSd9jPEZs5dIdeEsZ8IcgbMmdxeUHGLkfn-0NeppT3URvw6KVQ/viewform
+- - **Link các sơ đồ (draw.io):** https://drive.google.com/file/d/1ULLKtjpBjA9gc-f3QIAUXMr0_V5P2Hfu/view
 
 ## 2. Phạm vi MVP
 | Trạng thái | Nội dung |
